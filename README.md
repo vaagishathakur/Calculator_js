@@ -60,7 +60,7 @@ calculator-project/
 Add your GitHub Pages link here:
 
 ```bash
-https://yourusername.github.io/calculator-project/
+https://vaagishathakur.github.io/Calculator_js/
 ```
 
 ---
